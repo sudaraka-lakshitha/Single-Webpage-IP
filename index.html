@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flora Aura - Exquisite premium floral designs and boutique flower arrangements. Handcrafted bouquets, premium orchids, custom orders and fast local delivery.">
+  <title>Flora Aura | Premium Artisanal Floristry & Bouquet Boutique</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo" id="logoLink">
+        <span class="logo-icon">✿</span> Flora Aura
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link" id="navHome">Home</a></li>
+          <li><a href="#about" class="nav-link" id="navAbout">Our Story</a></li>
+          <li><a href="#gallery" class="nav-link" id="navGallery">Collections</a></li>
+          <li><a href="#pricing" class="nav-link" id="navPricing">Arrangements</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn-contact-nav" id="navContact">Get in Touch</a>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="hero-tagline">Artisanal Floristry Boutique</span>
+      <h1>Crafting Nature's<br><span>Silent Language</span></h1>
+      <p>Luxury handcrafted floral designs tailored to your story. We curate fresh seasonal blooms to create moments of pure wonder, delivered straight to your door.</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-primary" id="heroExploreBtn">Explore Collections</a>
+        <a href="#pricing" class="btn-secondary" id="heroPricingBtn">View Packages</a>
+      </div>
+    </div>
+
+    <div class="hero-glass-card">
+      <h4>Today's Fresh Bloom</h4>
+      <p>A pristine assortment of fresh-cut Ecuadorian garden roses and soft white lilies.</p>
+      <ul>
+        <li>100% Organic & Sustainably Sourced</li>
+        <li>Hand-tied by Master Florists</li>
+        <li>Same-Day Hand Delivery</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="table-tag" style="margin-bottom: 1rem;">Who We Are</span>
+          <h2>A Heritage of Beauty</h2>
+          <p class="about-highlight">Founded in 2012, Flora Aura was born out of a deep-seated passion for organic art and the timeless beauty of floral expression.</p>
+          <p>We work directly with sustainable, local growers to source the finest flowers, ensuring every stem is harvested at peak bloom. Our designers combine classic European floristry techniques with modern minimalist styling to build unique centerpieces, luxury bridal bouquets, and delicate celebratory arrangements.</p>
+          <p>Watch our short studio video on the right to preview our daily assembly of natural wonders in action.</p>
+        </div>
+
+        <div class="about-video-wrapper">
+          <video id="studioPromoVideo" controls preload="auto" poster="assets/roses.png" aria-label="Studio Promo Video of Flowers Blooming">
+            <source src="assets/promo-video.mp4" type="video/mp4">
+            Your browser does not support HTML5 video streaming. Here is a <a href="assets/promo-video.mp4">direct hyperlink to download the video</a>.
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="gallery-intro">
+        <span class="table-tag" style="margin-bottom: 1rem;">Curated Collections</span>
+        <h2>Signature Blooms</h2>
+        <p>Explore our classic collections. Handpicked, styled, and ready to brighten any room.</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <article class="gallery-card">
+          <div class="gallery-img-container">
+            <img src="assets/roses.png" alt="A luxurious bouquet of premium pastel pink and red roses with delicate dew drops" loading="lazy">
+            <span class="gallery-card-badge">Bestseller</span>
+          </div>
+          <div class="gallery-card-content">
+            <h3>Eternal Roses</h3>
+            <p>Stunning, long-stem Ecuadorian garden roses arranged with silver-dollar eucalyptus in a luxury vase.</p>
+            <div class="gallery-card-footer">
+              <span class="price-tag">From LKR 25,500</span>
+              <a href="#order" class="gallery-link" id="orderRosesBtn">Order Now &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="gallery-img-container">
+            <img src="assets/orchids.png" alt="Minimalist purple and white phalaenopsis orchids in a modern white ceramic vase" loading="lazy">
+            <span class="gallery-card-badge">Exotic</span>
+          </div>
+          <div class="gallery-card-content">
+            <h3>Royal Orchids</h3>
+            <p>Elegant Phalaenopsis orchids potted in handcrafted ceramic planters. Minimalist, sculptural, and long-lasting.</p>
+            <div class="gallery-card-footer">
+              <span class="price-tag">From LKR 36,000</span>
+              <a href="#order" class="gallery-link" id="orderOrchidsBtn">Order Now &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="gallery-img-container">
+            <img src="assets/lilies.png" alt="A vibrant cluster of fresh white calla lilies surrounded by deep green foliage" loading="lazy">
+            <span class="gallery-card-badge">Fragrant</span>
+          </div>
+          <div class="gallery-card-content">
+            <h3>Pristine Lilies</h3>
+            <p>Fragrant white stargazer lilies, paired with baby's breath and fresh greenery. Perfect for modern spaces.</p>
+            <div class="gallery-card-footer">
+              <span class="price-tag">From LKR 22,500</span>
+              <a href="#order" class="gallery-link" id="orderLiliesBtn">Order Now &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="gallery-img-container">
+            <img src="assets/bouquets.jpg" alt="A colorful hand-tied rustic garden bouquet featuring wildflowers and greenery" loading="lazy">
+            <span class="gallery-card-badge">Hand-Tied</span>
+          </div>
+          <div class="gallery-card-content">
+            <h3>Rustic Garden</h3>
+            <p>A whimsical, colorful assortment of seasonal wildflowers, ranunculus, and field foliage hand-tied with burlap.</p>
+            <div class="gallery-card-footer">
+              <span class="price-tag">From LKR 19,500</span>
+              <a href="#order" class="gallery-link" id="orderBouquetsBtn">Order Now &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="pricing-header">
+        <span class="table-tag" style="margin-bottom: 1rem;">Pricing Guide</span>
+        <h2>Floral Arrangement Packages</h2>
+        <p>Browse our pricing options. You can use the search bar below to filter packages by bouquet name, flower content, or occasion instantly.</p>
+      </div>
+
+      <div class="filter-wrapper">
+        <div class="search-box">
+          <input type="text" id="tableSearch" placeholder="Search arrangements, flowers, or occasion...">
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="responsive-table" id="arrangementsTable">
+          <thead>
+            <tr>
+              <th scope="col">Arrangement Name</th>
+              <th scope="col">Flowers Included</th>
+              <th scope="col">Recommended Occasion</th>
+              <th scope="col">Price</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Majestic Rose Symphony</strong></td>
+              <td>Red Roses, Pink Spray Roses, Eucalyptus</td>
+              <td>Anniversaries & Romance</td>
+              <td class="table-price">LKR 28,500</td>
+              <td><button class="btn-order-table" id="orderSymphonyBtn">Order</button></td>
+            </tr>
+            <tr>
+              <td><strong>Midnight Orchid Elegance</strong></td>
+              <td>Purple Phalaenopsis Orchids, White Lilies</td>
+              <td>Corporate Events & Galas</td>
+              <td class="table-price">LKR 40,500</td>
+              <td><button class="btn-order-table" id="orderMidnightBtn">Order</button></td>
+            </tr>
+            <tr>
+              <td><strong>Sunshine Lily Cascade</strong></td>
+              <td>Yellow Lilies, Chamomile Blooms, Ivy Leaves</td>
+              <td>Get Well Soon & Birthdays</td>
+              <td class="table-price">LKR 23,400</td>
+              <td><button class="btn-order-table" id="orderSunshineBtn">Order</button></td>
+            </tr>
+            <tr>
+              <td><strong>Rustic Wildflower Meadows</strong></td>
+              <td>Ranunculus, Lavender, Field Chamomile, Burlap wrap</td>
+              <td>Congratulations & Friendship</td>
+              <td class="table-price">LKR 20,400</td>
+              <td><button class="btn-order-table" id="orderMeadowsBtn">Order</button></td>
+            </tr>
+            <tr>
+              <td><strong>Pure Romance Bloom Box</strong></td>
+              <td>White Hydrangeas, Blush Peonies, Dusty Miller</td>
+              <td>Weddings & Proposals</td>
+              <td class="table-price">LKR 45,000</td>
+              <td><button class="btn-order-table" id="orderRomanceBoxBtn">Order</button></td>
+            </tr>
+
+            <tr class="no-results-row" style="display: none;">
+              <td colspan="5" class="no-results-msg" style="display: table-cell;">No arrangements match your search filter. Try searching for 'roses', 'wedding', or 'lilies'!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-section">
+        <div class="contact-info">
+          <span class="table-tag" style="margin-bottom: 1rem;">Contact Us</span>
+          <h2>Visit Our Studio</h2>
+          <p>Would you like a custom arrangement built to your precise requirements? Reach out to us or drop by our studio. Our master florists are always here to help you select the perfect stems.</p>
+
+          <ul class="contact-details-list">
+            <li>
+              <span class="icon">📍</span>
+              <div>
+                <strong>Location:</strong><br>
+                Flora Aura Garden Boutique,<br>
+                42 Flower Road, Colombo 07, Sri Lanka
+              </div>
+            </li>
+            <li>
+              <span class="icon">📞</span>
+              <div>
+                <strong>Phone Inquiry:</strong><br>
+                <a href="tel:+94111234567" id="telLink">+94 (11) 1234567</a> (Free consultation)
+              </div>
+            </li>
+            <li>
+              <span class="icon">✉</span>
+              <div>
+                <strong>Email Address:</strong><br>
+                <a href="mailto:design@floraaura.com" id="emailLink">design@floraaura.com</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="contactForm" aria-label="Contact Form">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" placeholder="yourname@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Describe Your Arrangement Needs</label>
+              <textarea id="contactMessage" rows="5" placeholder="Tell us about the occasion, color palette preferences, or specific flowers you would love to include..." required></textarea>
+            </div>
+            <button type="submit" class="btn-form-submit" id="formSubmitBtn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="padding: 0;">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 style="color: var(--color-gold-light);">Flora Aura</h4>
+          <p>Crafting natural elegance and silent poetry since 2012. Our flower studio creates artistic arrangements for modern minds, bringing nature's best straight to your sanctuary.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" id="socialInsta" aria-label="Instagram">
+              <span style="font-size: 1.1rem;">📸</span>
+            </a>
+            <a href="#" class="social-circle" id="socialPinterest" aria-label="Pinterest">
+              <span style="font-size: 1.1rem;">📌</span>
+            </a>
+            <a href="#" class="social-circle" id="socialFB" aria-label="Facebook">
+              <span style="font-size: 1.1rem;">👤</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio Hours</h4>
+          <p><strong>Monday - Friday:</strong><br>8:00 AM - 6:00 PM</p>
+          <p><strong>Saturday:</strong><br>9:00 AM - 5:00 PM</p>
+          <p><strong>Sunday:</strong><br>Closed (Special events only)</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Browse Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery">Roses Selection</a></li>
+            <li><a href="#gallery">Minimal Orchids</a></li>
+            <li><a href="#gallery">White Stargazer Lilies</a></li>
+            <li><a href="#gallery">Hand-tied Wildflowers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Back to Top</a></li>
+            <li><a href="#about">Studio Philosophy</a></li>
+            <li><a href="#pricing">Price Packages</a></li>
+            <li><a href="#contact">Consultation Form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Flora Aura. All rights reserved.</p>
+        <div class="footer-bottom-links">
+
+          <a href="https://example.com/privacy" id="privacyPolicyLink">Privacy Policy</a>
+          <a href="https://example.com/terms" id="termsLink">Terms of Service</a>
+          <a href="https://example.com/delivery" id="deliveryPolicyLink">Delivery Guidelines</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="orderModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-box">
+      <div class="modal-icon">🌸</div>
+      <h3 id="modalHeading">Product Details</h3>
+      <div class="modal-img-container" style="margin: 1rem 0; height: 180px; border-radius: var(--border-radius-md); overflow: hidden; border: 1px solid rgba(0,0,0,0.05);">
+        <img id="modalProductImg" src="assets/roses.png" alt="Selected Arrangement" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="modal-details" style="text-align: left; margin: 1.5rem 0; background: #fdfbf7; padding: 1.5rem; border-radius: 12px; border: 1px dashed var(--color-gold);">
+        <p style="margin-bottom: 0.8rem; color: var(--color-text-dark);"><strong>Name:</strong> <span id="modalArrangementName">Bespoke Arrangement</span></p>
+        <p style="margin-bottom: 0.8rem; color: var(--color-text-dark);"><strong>Flowers:</strong> <span id="modalFlowers">Various seasonal blooms</span></p>
+        <p style="margin-bottom: 0.8rem; color: var(--color-text-dark);"><strong>Occasion:</strong> <span id="modalOccasion">General Gifting</span></p>
+        <p style="margin-bottom: 0; color: var(--color-text-dark);"><strong>Price:</strong> <span id="modalPrice" class="table-price" style="font-size: 1.25rem;">LKR 0.00</span></p>
+      </div>
+      <p style="font-size: 0.9rem;">To place an order or schedule a custom variation, please send us a message through the contact form below or call our studio directly.</p>
+      <button id="closeModalBtn" class="btn-modal-close" aria-label="Close dialog">Close Details</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
